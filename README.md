@@ -8,6 +8,8 @@
 
 <img src="https://komarev.com/ghpvc/?username=jw-notes&label=PROFILE+VIEWS&color=5e81ac&style=for-the-badge" alt="Profile views">
 
+**[jw-notes.github.io](https://jw-notes.github.io/)**
+
 </div>
 
 ---
@@ -29,6 +31,7 @@ This GitHub is basically my public notebook. Projects, experiments, research, un
 
 ## Current Interests
 
+- Console homebrew (PS3 / PS4)
 - Reverse engineering
 - Cybersecurity & ethical security research
 - JavaScript
@@ -49,6 +52,8 @@ This GitHub is basically my public notebook. Projects, experiments, research, un
 
 <div align="center">
 
+<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black">
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
@@ -99,9 +104,8 @@ Others exist because I wondered:
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=jw-notes&show_icons=true&theme=nord&hide_border=true&include_all_commits=true" alt="GitHub stats">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jw-notes&layout=compact&theme=nord&hide_border=true" alt="Top languages">
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jw-notes&theme=nord_dark" alt="GitHub stats">
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=jw-notes&theme=nord_dark" alt="Top languages by commit">
 
 </div>
 
